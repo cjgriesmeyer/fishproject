@@ -1,14 +1,14 @@
 {
-  "resourceType": "GMPath",
-  "resourceVersion": "1.0",
-  "name": "p_citizen_cityPlanetStreetScenic",
-  "closed": true,
-  "kind": 1,
-  "parent": {
-    "name": "CITY PLANET",
-    "path": "folders/Paths/CITY PLANET.yy",
+  "$GMPath":"",
+  "%Name":"p_citizen_cityPlanetStreetScenic",
+  "closed":true,
+  "kind":1,
+  "name":"p_citizen_cityPlanetStreetScenic",
+  "parent":{
+    "name":"CITY PLANET",
+    "path":"folders/Paths/CITY PLANET.yy",
   },
-  "points": [
+  "points":[
     {"speed":100.0,"x":-160.0,"y":352.0,},
     {"speed":100.0,"x":576.0,"y":512.0,},
     {"speed":100.0,"x":608.0,"y":448.0,},
@@ -64,5 +64,7 @@
     {"speed":100.0,"x":32.0,"y":480.0,},
     {"speed":100.0,"x":-160.0,"y":288.0,},
   ],
-  "precision": 4,
+  "precision":4,
+  "resourceType":"GMPath",
+  "resourceVersion":"2.0",
 }

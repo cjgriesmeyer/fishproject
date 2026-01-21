@@ -1,0 +1,23 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Player","order":1,"path":"folders/Player.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"Main Menu Must Always Be First!","order":1,"path":"notes/Main Menu Must Always Be First!/Main Menu Must Always Be First!.yy",},
+    {"name":"Tasks List","order":2,"path":"notes/Tasks List/Tasks List.yy",},
+    {"name":"o_combatPlayerNew","order":8,"path":"objects/o_combatPlayerNew/o_combatPlayerNew.yy",},
+    {"name":"o_cutsceneCombatPlayer","order":2,"path":"objects/o_cutsceneCombatPlayer/o_cutsceneCombatPlayer.yy",},
+    {"name":"o_missilePickup","order":4,"path":"objects/o_missilePickup/o_missilePickup.yy",},
+    {"name":"o_playerSeedParent","order":3,"path":"objects/o_playerSeedParent/o_playerSeedParent.yy",},
+    {"name":"o_powerupHolder","order":1,"path":"objects/o_powerupHolder/o_powerupHolder.yy",},
+    {"name":"o_reversalVortex","order":3,"path":"objects/o_reversalVortex/o_reversalVortex.yy",},
+    {"name":"o_shipHealthKit","order":2,"path":"objects/o_shipHealthKit/o_shipHealthKit.yy",},
+    {"name":"o_sunShipLaser_1","order":1,"path":"objects/o_sunShipLaser_1/o_sunShipLaser_1.yy",},
+    {"name":"s_combatPlayer","order":5,"path":"sprites/s_combatPlayer/s_combatPlayer.yy",},
+    {"name":"s_overworldPlayer","order":6,"path":"sprites/s_overworldPlayer/s_overworldPlayer.yy",},
+    {"name":"s_player1Stand","order":7,"path":"sprites/s_player1Stand/s_player1Stand.yy",},
+    {"name":"s_reversalPellet_1","order":1,"path":"sprites/s_reversalPellet_1/s_reversalPellet_1.yy",},
+    {"name":"s_reversalPellet_2","order":2,"path":"sprites/s_reversalPellet_2/s_reversalPellet_2.yy",},
+    {"name":"s_sunShipLaser_1","order":3,"path":"sprites/s_sunShipLaser_1/s_sunShipLaser_1.yy",},
+  ],
+}

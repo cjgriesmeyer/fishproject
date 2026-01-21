@@ -1,14 +1,14 @@
 {
-  "resourceType": "GMPath",
-  "resourceVersion": "1.0",
-  "name": "p_citizen_cityPlanetStreetCrime",
-  "closed": true,
-  "kind": 1,
-  "parent": {
-    "name": "CITY PLANET",
-    "path": "folders/Paths/CITY PLANET.yy",
+  "$GMPath":"",
+  "%Name":"p_citizen_cityPlanetStreetCrime",
+  "closed":true,
+  "kind":1,
+  "name":"p_citizen_cityPlanetStreetCrime",
+  "parent":{
+    "name":"CITY PLANET",
+    "path":"folders/Paths/CITY PLANET.yy",
   },
-  "points": [
+  "points":[
     {"speed":100.0,"x":-128.0,"y":384.0,},
     {"speed":100.0,"x":64.0,"y":352.0,},
     {"speed":100.0,"x":192.0,"y":352.0,},
@@ -70,5 +70,7 @@
     {"speed":100.0,"x":-109.73589,"y":732.00525,},
     {"speed":100.0,"x":-341.44043,"y":594.70044,},
   ],
-  "precision": 4,
+  "precision":4,
+  "resourceType":"GMPath",
+  "resourceVersion":"2.0",
 }

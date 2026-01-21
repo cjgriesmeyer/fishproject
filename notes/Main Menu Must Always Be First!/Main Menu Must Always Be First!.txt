@@ -1,0 +1,1 @@
+Several global variables, like player health, are declared here

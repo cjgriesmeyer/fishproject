@@ -1,14 +1,14 @@
 {
-  "resourceType": "GMPath",
-  "resourceVersion": "1.0",
-  "name": "p_citizen_cityPlanetStreetStart",
-  "closed": true,
-  "kind": 1,
-  "parent": {
-    "name": "CITY PLANET",
-    "path": "folders/Paths/CITY PLANET.yy",
+  "$GMPath":"",
+  "%Name":"p_citizen_cityPlanetStreetStart",
+  "closed":true,
+  "kind":1,
+  "name":"p_citizen_cityPlanetStreetStart",
+  "parent":{
+    "name":"CITY PLANET",
+    "path":"folders/Paths/CITY PLANET.yy",
   },
-  "points": [
+  "points":[
     {"speed":100.0,"x":384.0,"y":896.0,},
     {"speed":100.0,"x":384.0,"y":704.0,},
     {"speed":100.0,"x":160.0,"y":704.0,},
@@ -101,5 +101,7 @@
     {"speed":100.0,"x":572.0473,"y":617.8025,},
     {"speed":100.0,"x":450.30774,"y":1011.43994,},
   ],
-  "precision": 4,
+  "precision":4,
+  "resourceType":"GMPath",
+  "resourceVersion":"2.0",
 }
